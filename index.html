@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Sainte Andrée - Aide Humanitaire</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+      // Remplace "VOTRE_PUBLIC_KEY" par ta clé publique EmailJS
+      emailjs.init("VOTRE_PUBLIC_KEY"); 
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>ONG Sainte Andrée</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">À propos</a></li>
+                <li class="nav-item"><a href="#missions" class="nav-link">Nos Missions</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">ONG Sainte Andrée</h1>
+                <p class="hero-subtitle">Ensemble pour un monde meilleur</p>
+                <p class="hero-description">Notre organisation humanitaire travaille chaque jour pour venir en aide aux personnes dans le besoin, partout dans le monde.</p>
+                <div class="hero-buttons">
+                    <a href="donation.html" class="btn btn-primary"><i class="fas fa-donate"></i> Faire un don</a>
+                    <a href="volunteer.html" class="btn btn-secondary"><i class="fas fa-hands-helping"></i> Devenir bénévole</a>
+                    <a href="admin/login.html" class="btn btn-admin"><i class="fas fa-user-shield"></i> Administration</a>
+                </div>
+            </div>
+            <div class="hero-image"><div class="hero-placeholder"><i class="fas fa-hands-helping"></i></div></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>À propos de nous</h2>
+                <p>Découvrez notre engagement humanitaire</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Notre histoire</h3>
+                    <p>L'ONG Sainte Andrée est une organisation humanitaire dédiée à l'aide aux populations vulnérables.</p>
+                    <p>Notre mission est de promouvoir la solidarité internationale et de répondre aux crises humanitaires avec efficacité et compassion.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item"><h4>10+</h4><p>Années d'expérience</p></div>
+                    <div class="stat-item"><h4>50k+</h4><p>Personnes aidées</p></div>
+                    <div class="stat-item"><h4>25+</h4><p>Pays intervenus</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missions Section -->
+    <section id="missions" class="missions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Missions</h2>
+                <p>Nos principaux domaines d'intervention</p>
+            </div>
+            <div class="missions-grid">
+                <div class="mission-card"><div class="mission-icon"><i class="fas fa-medkit"></i></div><h3>Santé</h3><p>Accès aux soins de santé primaires et aux médicaments essentiels pour les populations défavorisées.</p></div>
+                <div class="mission-card"><div class="mission-icon"><i class="fas fa-graduation-cap"></i></div><h3>Éducation</h3><p>Promouvoir l'accès à l'éducation pour tous les enfants.</p></div>
+                <div class="mission-card"><div class="mission-icon"><i class="fas fa-tint"></i></div><h3>Eau et assainissement</h3><p>Fournir l'accès à l'eau potable et aux installations sanitaires dans les zones défavorisées.</p></div>
+                <div class="mission-card"><div class="mission-icon"><i class="fas fa-utensils"></i></div><h3>Sécurité alimentaire</h3><p>Lutter contre la faim et la malnutrition dans les zones touchées par la pauvreté.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contactez-nous</h2>
+                <p>Nous sommes là pour vous aider</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><div><h4>Adresse</h4><p>Yopougon, Abidjan, Côte d'Ivoire</p></div></div>
+                    <div class="contact-item"><i class="fas fa-phone"></i><div><h4>Téléphone</h4><p>+225 07 58 00 18 24</p></div></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>mfesdona025@gmail.com</p></div></div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <h3>Envoyez-nous un message</h3>
+                    <div class="form-group"><input type="text" id="from_name" name="from_name" placeholder="Votre nom" required></div>
+                    <div class="form-group"><input type="email" id="from_email" name="from_email" placeholder="Votre email" required></div>
+                    <div class="form-group"><input type="text" id="subject" name="subject" placeholder="Sujet" required></div>
+                    <div class="form-group"><textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea></div>
+                    <button type="submit" class="btn btn-primary" id="submitBtn"><i class="fas fa-paper-plane"></i> Envoyer</button>
+                    <p id="formStatus" style="margin-top:10px; font-weight:600;"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ONG Sainte Andrée</h3>
+                    <p>Ensemble pour un monde meilleur. Rejoignez notre mission humanitaire.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ONG Sainte Andrée. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script EmailJS -->
+    <script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const btn = document.getElementById('submitBtn');
+        const status = document.getElementById('formStatus');
+
+        btn.disabled = true;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Envoi en cours...';
+        status.textContent = '';
+
+        const templateParams = {
+            from_name:  document.getElementById('from_name').value,
+            from_email: document.getElementById('from_email').value,
+            subject:    document.getElementById('subject').value,
+            message:    document.getElementById('message').value
+            // Le destinataire fixe est défini dans le template EmailJS
+        };
+
+       emailjs.init("VOTRE_PUBLIC_KEY");
+emailjs.send('VOTRE_SERVICE_ID', 'VOTRE_TEMPLATE_ID', templateParams)
+    });
+    </script>
+
+</body>
+</html>

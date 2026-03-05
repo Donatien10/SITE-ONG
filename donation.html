@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faire un don - ONG Sainte Andrée</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>ONG Sainte Andrée</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#missions" class="nav-link">Nos Missions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Donation Hero Section -->
+    <section class="donation-hero">
+        <div class="container">
+            <div class="donation-hero-content">
+                <h1>Faites un don aujourd'hui</h1>
+                <p>Votre générosité peut changer des vies</p>
+                <div class="donation-impact">
+                    <div class="impact-item">
+                        <i class="fas fa-heart"></i>
+                        <h3>100% transparent</h3>
+                        <p>Tous nos dons sont utilisés efficacement</p>
+                    </div>
+                    <div class="impact-item">
+                        <i class="fas fa-users"></i>
+                        <h3>+50 000 personnes</h3>
+                        <p>Aidées grâce à vos dons</p>
+                    </div>
+                    <div class="impact-item">
+                        <i class="fas fa-globe-africa"></i>
+                        <h3>+25 pays</h3>
+                        <p>Où nous intervenons</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-form-container">
+                <div class="donation-info">
+                    <h2>Pourquoi faire un don ?</h2>
+                    <p>Votre soutien nous permet de continuer nos missions humanitaires et d'aider les personnes dans le besoin.</p>
+                    
+                    <div class="donation-uses">
+                        <h3>Comment vos dons sont utilisés</h3>
+                        <div class="use-item">
+                            <div class="use-icon" style="background: var(--primary-orange);">
+                                <i class="fas fa-medkit"></i>
+                            </div>
+                            <div class="use-content">
+                                <h4>40% - Santé</h4>
+                                <p>Accès aux soins médicaux et médicaments</p>
+                            </div>
+                        </div>
+                        <div class="use-item">
+                            <div class="use-icon" style="background: var(--primary-green);">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="use-content">
+                                <h4>30% - Éducation</h4>
+                                <p>Scolarisation des enfants défavorisés</p>
+                            </div>
+                        </div>
+                        <div class="use-item">
+                            <div class="use-icon" style="background: #4A90E2;">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div class="use-content">
+                                <h4>20% - Eau</h4>
+                                <p>Accès à l'eau potable et assainissement</p>
+                            </div>
+                        </div>
+                        <div class="use-item">
+                            <div class="use-icon" style="background: #F39C12;">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="use-content">
+                                <h4>10% - Alimentation</h4>
+                                <p>Lutte contre la faim et malnutrition</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donation-form-wrapper">
+                    <form class="donation-form" id="donationForm">
+                        <h3>Faites votre don</h3>
+                        
+                        <div class="form-group">
+                            <label>Quel montant souhaitez-vous donner ?</label>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="5000">5 000 FCFA</button>
+                                <button type="button" class="amount-btn" data-amount="10000">10 000 FCFA</button>
+                                <button type="button" class="amount-btn" data-amount="25000">25 000 FCFA</button>
+                                <button type="button" class="amount-btn" data-amount="50000">50 000 FCFA</button>
+                                <button type="button" class="amount-btn" data-amount="other">Autre</button>
+                            </div>
+                            <input type="number" id="customAmount" placeholder="Entrez un montant personnalisé" style="display: none;">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donorName">Nom complet *</label>
+                            <input type="text" id="donorName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donorEmail">Email *</label>
+                            <input type="email" id="donorEmail" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donorPhone">Téléphone</label>
+                            <input type="tel" id="donorPhone" placeholder="+225 07 58 00 18 24">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donationType">Type de don</label>
+                            <select id="donationType">
+                                <option value="unique">Don unique</option>
+                                <option value="mensuel">Don mensuel</option>
+                                <option value="annuel">Don annuel</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donorAddress">Adresse</label>
+                            <input type="text" id="donorAddress" placeholder="Yopougon, Abidjan">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="donorMessage">Message (optionnel)</label>
+                            <textarea id="donorMessage" rows="3" placeholder="Un message pour nos équipes..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="newsletter" checked>
+                                <span class="checkmark"></span>
+                                Je souhaite recevoir des nouvelles de l'ONG Sainte Andrée
+                            </label>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="anonymous">
+                                <span class="checkmark"></span>
+                                Je souhaite rester anonyme
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-donation">
+                            Procéder au paiement
+                        </button>
+
+                        <div class="payment-methods">
+                            <p>Nous acceptons :</p>
+                            <div class="payment-icons">
+                                <i class="fab fa-cc-visa"></i>
+                                <i class="fab fa-cc-mastercard"></i>
+                                <i class="fas fa-mobile-alt"></i>
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Modal -->
+    <div id="thankYouModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="thank-you-content">
+                <i class="fas fa-heart thank-you-icon"></i>
+                <h2>Merci pour votre générosité !</h2>
+                <p>Votre don a été enregistré avec succès.</p>
+                <p>Nous vous enverrons un reçu par email dans les prochaines minutes.</p>
+                <button class="btn btn-primary" onclick="closeThankYouModal()">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ONG Sainte Andrée</h3>
+                    <p>Ensemble pour un monde meilleur. Rejoignez notre mission humanitaire.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="index.html#about">À propos</a></li>
+                        <li><a href="index.html#missions">Missions</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Nos missions</h4>
+                    <ul>
+                        <li><a href="#">Santé</a></li>
+                        <li><a href="#">Éducation</a></li>
+                        <li><a href="#">Eau et assainissement</a></li>
+                        <li><a href="#">Sécurité alimentaire</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ONG Sainte Andrée. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/notifications.js"></script>
+    <script src="js/donation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
